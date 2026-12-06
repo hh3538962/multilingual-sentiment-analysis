@@ -1,0 +1,59 @@
+/* The whole look of the dashboard, in one place.
+   White background, near-black text, light grey dividers. Black is the only accent colour.
+   Font sizes: page title 30, section 18, body 14, small 12.
+   (app.py repeats the few colours the Qt palette and the matplotlib charts need; keep them equal.) */
+
+QWidget { font-family: "Segoe UI Variable Text", "Segoe UI"; font-size: 14px; color: #1D1D1F; background: #FFFFFF; }
+
+/* text */
+QLabel#pageTitle { font-size: 30px; font-weight: 600; }
+QLabel#section   { font-size: 18px; font-weight: 600; }
+QLabel#metric    { font-size: 30px; font-weight: 600; }
+QLabel#small     { font-size: 12px; color: #6E6E73; }
+QLabel#verdict   { background: #1D1D1F; color: #FFFFFF; border-radius: 26px; padding: 10px 40px;
+                   font-size: 24px; font-weight: 600; letter-spacing: 1px; }   /* pill: radius = half its height */
+QLabel#verdictText { font-size: 18px; }
+
+/* left sidebar */
+QFrame#sidebar { border: none; border-right: 1px solid #E5E5EA; }
+QListWidget#nav { border: none; outline: 0; }
+QListWidget#nav::item { color: #1D1D1F; padding: 8px 12px; margin: 1px 0; border-radius: 8px; }
+QListWidget#nav::item:hover { background: #F5F5F7; }
+QListWidget#nav::item:selected { background: #F5F5F7; color: #1D1D1F; }
+
+/* language pair: two-option segmented control */
+QFrame#segment { background: #F5F5F7; border-radius: 9px; }
+QPushButton#seg { background: transparent; color: #6E6E73; border: 1px solid transparent; border-radius: 7px;
+                  padding: 6px 4px; font-size: 12px; font-weight: 600; }
+QPushButton#seg:checked { background: #FFFFFF; color: #1D1D1F; border: 1px solid #E5E5EA; }
+QPushButton#seg:hover:!checked { color: #1D1D1F; }
+
+/* cards (also the "What this shows" box) */
+QFrame#card, QFrame#caption { background: #FFFFFF; border: 1px solid #E5E5EA; border-radius: 16px; }
+/* card padding (24px) is set as layout margins in app.py: card() and caption() */
+
+/* buttons */
+QPushButton { background: #1D1D1F; color: #FFFFFF; border: 1px solid #1D1D1F; border-radius: 8px;
+              padding: 8px 16px; font-weight: 600; }
+QPushButton:hover { background: #3A3A3C; border-color: #3A3A3C; }
+QPushButton#secondary, QPushButton#example { background: #FFFFFF; color: #1D1D1F; border: 1px solid #E5E5EA; }
+QPushButton#example { font-weight: normal; padding: 5px 12px; }
+QPushButton#secondary:hover, QPushButton#example:hover { background: #F5F5F7; }
+
+/* tables: no grid lines, thin row dividers only */
+QTableWidget { border: none; gridline-color: #FFFFFF; alternate-background-color: #FFFFFF;
+               selection-background-color: #F5F5F7; selection-color: #1D1D1F; }
+QTableWidget::item { border-bottom: 1px solid #E5E5EA; padding: 4px 8px; }
+QHeaderView::section { background: #FFFFFF; color: #6E6E73; font-size: 12px; font-weight: 600;
+                       border: none; border-bottom: 1px solid #E5E5EA; padding: 6px 8px; }
+QTableCornerButton::section { background: #FFFFFF; border: none; }
+
+/* inputs */
+QTextEdit, QComboBox { border: 1px solid #E5E5EA; border-radius: 8px; padding: 6px; }
+QTextEdit:focus, QComboBox:focus { border-color: #1D1D1F; }
+QComboBox QAbstractItemView { border: 1px solid #E5E5EA; selection-background-color: #F5F5F7; selection-color: #1D1D1F; }
+
+/* scroll areas, status bar, tooltips */
+QScrollArea { border: none; }
+QStatusBar { color: #6E6E73; font-size: 12px; border-top: 1px solid #E5E5EA; }
+QToolTip { color: #1D1D1F; background: #FFFFFF; border: 1px solid #E5E5EA; }

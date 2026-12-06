@@ -1,0 +1,3 @@
+﻿language,records,mean_chars,median_chars,mean_tokens,median_tokens,negative_count,negative_pct,neutral_count,neutral_pct,positive_count,positive_pct
+English,7241,109.5,56.0,13.0,7.0,3359,46.4,1482,20.5,2400,33.1
+French,7487,107.0,60.0,11.7,7.0,3352,44.8,1558,20.8,2577,34.4

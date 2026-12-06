@@ -1,0 +1,47 @@
+# ---- Review text (third-party content, do not publish) ----
+# Raw scraped reviews. Keep only the collection log, which lists sources, dates and counts.
+# One folder per language pair: data/en_fr/..., data/ja_ar/...
+data/*/raw/*
+!data/*/raw/collection_log.csv
+# Cleaned reviews still contain the review text.
+data/*/clean/
+
+# ---- Large model files (about 16 MB per pair). Rebuild them with train_models.py ----
+models/*/*.joblib
+# models/<pair>/meta.json is small and stays tracked.
+
+# ---- Backups ----
+backup_*/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+
+# ---- PyInstaller build output ----
+# The executable bundles data/<pair>/clean (review text), so it must not be published either.
+build/
+dist/
+*.zip
+build_log.txt
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# ---- Not published ----
+# Old offscreen screenshots (fonts missing, text shows as boxes).
+screenshots/app_light/
+# Working notes for the AI assistant.
+CLAUDE.md
+
+# ---- Files that show real review text (kept locally, not published) ----
+outputs/*/error_examples.csv
+outputs/*/error_explained.csv
+outputs/*/error_review.csv
+outputs/*/similarity_queries.csv
+report_figures/
+# Models page screenshots show the wrong-prediction table (review text).
+screenshots/app_v3/4_models*.png
+screenshots/app_v2/*_tab4.png

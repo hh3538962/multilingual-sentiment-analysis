@@ -1,0 +1,11 @@
+google-play-scraper==1.2.7
+pandas==3.1.1
+numpy==2.4.6
+langdetect==1.0.9
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+fugashi==1.5.2
+unidic-lite==1.0.8
+PyQt6==6.12.1
+pyinstaller

@@ -1,0 +1,41 @@
+
+=== duplicate groups (majority-label rule) ===
+ pair  duplicate_groups  cross_language_groups  resolved_by_majority  dropped_on_tie  rows_in_tied_groups  language_ties  kept_in_other_language
+en_fr               429                     66                   324             105                  231             11                       0
+
+=== cleaning log ===
+language                                                                step  rows_removed  rows_after
+ English                                                            raw rows         10000       10000
+ English                                                  missing/empty text             0       10000
+ English                                                      invalid rating             0       10000
+ English                                             mostly non-Latin script           239        9761
+ English                                6+ words and detected language != en           386        9375
+ English                                 too short (<3 chars) after cleaning           264        9111
+ English                                                      no tokens left            37        9074
+ English       duplicate token strings with tied labels (all copies dropped)           111        8963
+ English duplicate token strings, whole pair (one copy kept, majority label)          1722        7241
+  French                                                            raw rows         10000       10000
+  French                                                  missing/empty text             0       10000
+  French                                                      invalid rating             0       10000
+  French                                             mostly non-Latin script           388        9612
+  French                                6+ words and detected language != fr           361        9251
+  French                                 too short (<3 chars) after cleaning           246        9005
+  French                                                      no tokens left            32        8973
+  French       duplicate token strings with tied labels (all copies dropped)           120        8853
+  French duplicate token strings, whole pair (one copy kept, majority label)          1366        7487
+
+=== EDA summary ===
+language        English  French
+records            7241    7487
+mean_chars        109.5   107.0
+median_chars       56.0    60.0
+mean_tokens        13.0    11.7
+median_tokens       7.0     7.0
+negative_count     3359    3352
+negative_pct       46.4    44.8
+neutral_count      1482    1558
+neutral_pct        20.5    20.8
+positive_count     2400    2577
+positive_pct       33.1    34.4
+
+Saved cleaned data to data\en_fr\clean\reviews_clean.csv; tables in outputs\en_fr\

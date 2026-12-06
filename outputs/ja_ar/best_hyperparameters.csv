@@ -1,0 +1,5 @@
+model,best_params,val_macro_f1
+Multinomial Naive Bayes,"{""alpha"": 0.1}",0.4938
+Logistic Regression,"{""C"": 1.0}",0.5343
+Linear SVM,"{""C"": 0.1}",0.5319
+Random Forest,"{""min_samples_leaf"": 3}",0.5199

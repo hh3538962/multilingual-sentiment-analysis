@@ -1,0 +1,9 @@
+model,evaluated_on,joint_macro_f1,separate_macro_f1,cross_lingual_direction,cross_lingual_macro_f1,vocab_overlap_with_other_language
+Multinomial Naive Bayes,English,0.4574,0.4584,trained on English -> tested on French,0.3716,0.0568
+Multinomial Naive Bayes,French,0.4933,0.4876,trained on French -> tested on English,0.3924,0.0525
+Logistic Regression,English,0.5153,0.5147,trained on English -> tested on French,0.3628,0.0568
+Logistic Regression,French,0.5476,0.5491,trained on French -> tested on English,0.3824,0.0525
+Linear SVM,English,0.5128,0.5109,trained on English -> tested on French,0.3994,0.0568
+Linear SVM,French,0.5301,0.5242,trained on French -> tested on English,0.436,0.0525
+Random Forest,English,0.4895,0.4951,trained on English -> tested on French,0.236,0.0568
+Random Forest,French,0.5197,0.5224,trained on French -> tested on English,0.2274,0.0525

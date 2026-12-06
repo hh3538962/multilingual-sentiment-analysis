@@ -1,0 +1,36 @@
+﻿name,value,how_computed
+fr_raw_reviews_older_than_2026-10-01_pct,21.6,reviews_fr_raw.csv: 2157 of 10000 raw French reviews have review_date before 2026-10-01
+en_langdetect_match_pct_0-2_words,12.2,reviews_en_raw.csv: share of the 2911 raw English reviews with 0-2 words (whitespace-separated) whose langdetect result is 'en'
+en_langdetect_match_pct_3-5_words,59.0,reviews_en_raw.csv: share of the 1737 raw English reviews with 3-5 words (whitespace-separated) whose langdetect result is 'en'
+en_langdetect_match_pct_6-10_words,83.2,reviews_en_raw.csv: share of the 1468 raw English reviews with 6-10 words (whitespace-separated) whose langdetect result is 'en'
+en_langdetect_match_pct_11+_words,94.3,reviews_en_raw.csv: share of the 3884 raw English reviews with 11+ words (whitespace-separated) whose langdetect result is 'en'
+en_langdetect_nonmatch_pct_1star,26.0,reviews_en_raw.csv: share of the 2000 raw 1-star English reviews whose langdetect result is not 'en'
+en_langdetect_nonmatch_pct_2star,25.8,reviews_en_raw.csv: share of the 2000 raw 2-star English reviews whose langdetect result is not 'en'
+en_langdetect_nonmatch_pct_3star,33.5,reviews_en_raw.csv: share of the 2000 raw 3-star English reviews whose langdetect result is not 'en'
+en_langdetect_nonmatch_pct_4star,42.8,reviews_en_raw.csv: share of the 2000 raw 4-star English reviews whose langdetect result is not 'en'
+en_langdetect_nonmatch_pct_5star,58.6,reviews_en_raw.csv: share of the 2000 raw 5-star English reviews whose langdetect result is not 'en'
+fr_langdetect_match_pct_0-2_words,19.9,reviews_fr_raw.csv: share of the 2778 raw French reviews with 0-2 words (whitespace-separated) whose langdetect result is 'fr'
+fr_langdetect_match_pct_3-5_words,61.2,reviews_fr_raw.csv: share of the 1649 raw French reviews with 3-5 words (whitespace-separated) whose langdetect result is 'fr'
+fr_langdetect_match_pct_6-10_words,87.1,reviews_fr_raw.csv: share of the 1525 raw French reviews with 6-10 words (whitespace-separated) whose langdetect result is 'fr'
+fr_langdetect_match_pct_11+_words,92.9,reviews_fr_raw.csv: share of the 4048 raw French reviews with 11+ words (whitespace-separated) whose langdetect result is 'fr'
+fr_langdetect_nonmatch_pct_1star,25.3,reviews_fr_raw.csv: share of the 2000 raw 1-star French reviews whose langdetect result is not 'fr'
+fr_langdetect_nonmatch_pct_2star,23.6,reviews_fr_raw.csv: share of the 2000 raw 2-star French reviews whose langdetect result is not 'fr'
+fr_langdetect_nonmatch_pct_3star,29.1,reviews_fr_raw.csv: share of the 2000 raw 3-star French reviews whose langdetect result is not 'fr'
+fr_langdetect_nonmatch_pct_4star,36.2,reviews_fr_raw.csv: share of the 2000 raw 4-star French reviews whose langdetect result is not 'fr'
+fr_langdetect_nonmatch_pct_5star,53.2,reviews_fr_raw.csv: share of the 2000 raw 5-star French reviews whose langdetect result is not 'fr'
+English: removed by 'missing/empty text',0,cleaning_log.csv (rows_after = 10000)
+English: removed by 'invalid rating',0,cleaning_log.csv (rows_after = 10000)
+English: removed by 'mostly non-Latin script',239,cleaning_log.csv (rows_after = 9761)
+English: removed by '6+ words and detected language != en',386,cleaning_log.csv (rows_after = 9375)
+English: removed by 'too short (<3 chars) after cleaning',264,cleaning_log.csv (rows_after = 9111)
+English: removed by 'no tokens left',37,cleaning_log.csv (rows_after = 9074)
+English: removed by 'duplicate token strings with tied labels (all copies dropped)',111,cleaning_log.csv (rows_after = 8963)
+"English: removed by 'duplicate token strings, whole pair (one copy kept, majority label)'",1722,cleaning_log.csv (rows_after = 7241)
+French: removed by 'missing/empty text',0,cleaning_log.csv (rows_after = 10000)
+French: removed by 'invalid rating',0,cleaning_log.csv (rows_after = 10000)
+French: removed by 'mostly non-Latin script',388,cleaning_log.csv (rows_after = 9612)
+French: removed by '6+ words and detected language != fr',361,cleaning_log.csv (rows_after = 9251)
+French: removed by 'too short (<3 chars) after cleaning',246,cleaning_log.csv (rows_after = 9005)
+French: removed by 'no tokens left',32,cleaning_log.csv (rows_after = 8973)
+French: removed by 'duplicate token strings with tied labels (all copies dropped)',120,cleaning_log.csv (rows_after = 8853)
+"French: removed by 'duplicate token strings, whole pair (one copy kept, majority label)'",1366,cleaning_log.csv (rows_after = 7487)

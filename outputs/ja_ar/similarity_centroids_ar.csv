@@ -1,0 +1,4 @@
+﻿,negative,neutral,positive
+negative,1.0,0.847,0.726
+neutral,0.847,1.0,0.834
+positive,0.726,0.834,1.0

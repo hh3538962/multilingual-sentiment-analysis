@@ -1,0 +1,54 @@
+{
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "chosen_model": "Logistic Regression",
+  "chosen_by": "best validation macro-F1",
+  "files": {
+    "Multinomial Naive Bayes": "nb",
+    "Logistic Regression": "lr",
+    "Linear SVM": "svm",
+    "Random Forest": "rf"
+  },
+  "test_results": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 0.5875,
+      "macro_precision": 0.5088,
+      "macro_recall": 0.4999,
+      "macro_f1": 0.4859,
+      "val_macro_f1": 0.4938
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.5582,
+      "macro_precision": 0.5204,
+      "macro_recall": 0.5189,
+      "macro_f1": 0.519,
+      "val_macro_f1": 0.5343
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.5912,
+      "macro_precision": 0.5232,
+      "macro_recall": 0.5215,
+      "macro_f1": 0.5164,
+      "val_macro_f1": 0.5319
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.5475,
+      "macro_precision": 0.5022,
+      "macro_recall": 0.5037,
+      "macro_f1": 0.5028,
+      "val_macro_f1": 0.5199
+    }
+  ],
+  "split_sizes": {
+    "train": 10022,
+    "val": 2148,
+    "test": 2148
+  }
+}

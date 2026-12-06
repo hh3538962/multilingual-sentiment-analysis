@@ -1,0 +1,37 @@
+
+Per-class (word TF-IDF + LR, test):
+   class  precision  recall     f1  support
+negative     0.6824  0.6465 0.6639     1007
+ neutral     0.2926  0.2785 0.2854      456
+positive     0.6168  0.6787 0.6463      747
+
+--- 3-class ---
+{'task': '3-class (neg/neu/pos)', 'features': 'word', 'model': 'Logistic Regression', 'C': 0.5, 'val_macro_f1': 0.5253, 'test_macro_f1': 0.532, 'n_test': 2210}
+{'task': '3-class (neg/neu/pos)', 'features': 'word', 'model': 'Linear SVM', 'C': 0.5, 'val_macro_f1': 0.5265, 'test_macro_f1': 0.5221, 'n_test': 2210}
+{'task': '3-class (neg/neu/pos)', 'features': 'char', 'model': 'Logistic Regression', 'C': 0.5, 'val_macro_f1': 0.5444, 'test_macro_f1': 0.5298, 'n_test': 2210}
+{'task': '3-class (neg/neu/pos)', 'features': 'char', 'model': 'Linear SVM', 'C': 0.5, 'val_macro_f1': 0.5342, 'test_macro_f1': 0.5337, 'n_test': 2210}
+{'task': '3-class (neg/neu/pos)', 'features': 'word+char', 'model': 'Logistic Regression', 'C': 1, 'val_macro_f1': 0.5398, 'test_macro_f1': 0.535, 'n_test': 2210}
+{'task': '3-class (neg/neu/pos)', 'features': 'word+char', 'model': 'Linear SVM', 'C': 0.1, 'val_macro_f1': 0.5373, 'test_macro_f1': 0.5308, 'n_test': 2210}
+
+--- binary: neutral removed ---
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'word', 'model': 'Logistic Regression', 'C': 5, 'val_macro_f1': 0.7664, 'test_macro_f1': 0.7625, 'n_test': 1754}
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'word', 'model': 'Linear SVM', 'C': 0.5, 'val_macro_f1': 0.7652, 'test_macro_f1': 0.7604, 'n_test': 1754}
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'char', 'model': 'Logistic Regression', 'C': 5, 'val_macro_f1': 0.7667, 'test_macro_f1': 0.7676, 'n_test': 1754}
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'char', 'model': 'Linear SVM', 'C': 0.1, 'val_macro_f1': 0.767, 'test_macro_f1': 0.7696, 'n_test': 1754}
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'word+char', 'model': 'Logistic Regression', 'C': 5, 'val_macro_f1': 0.7748, 'test_macro_f1': 0.7663, 'n_test': 1754}
+{'task': 'binary (neg/pos, neutral removed)', 'features': 'word+char', 'model': 'Linear SVM', 'C': 0.5, 'val_macro_f1': 0.7751, 'test_macro_f1': 0.7675, 'n_test': 1754}
+
+=== SUMMARY ===
+                             task  features               model   C  val_macro_f1  test_macro_f1  n_test
+            3-class (neg/neu/pos)      word Logistic Regression 0.5        0.5253         0.5320    2210
+            3-class (neg/neu/pos)      word          Linear SVM 0.5        0.5265         0.5221    2210
+            3-class (neg/neu/pos)      char Logistic Regression 0.5        0.5444         0.5298    2210
+            3-class (neg/neu/pos)      char          Linear SVM 0.5        0.5342         0.5337    2210
+            3-class (neg/neu/pos) word+char Logistic Regression 1.0        0.5398         0.5350    2210
+            3-class (neg/neu/pos) word+char          Linear SVM 0.1        0.5373         0.5308    2210
+binary (neg/pos, neutral removed)      word Logistic Regression 5.0        0.7664         0.7625    1754
+binary (neg/pos, neutral removed)      word          Linear SVM 0.5        0.7652         0.7604    1754
+binary (neg/pos, neutral removed)      char Logistic Regression 5.0        0.7667         0.7676    1754
+binary (neg/pos, neutral removed)      char          Linear SVM 0.1        0.7670         0.7696    1754
+binary (neg/pos, neutral removed) word+char Logistic Regression 5.0        0.7748         0.7663    1754
+binary (neg/pos, neutral removed) word+char          Linear SVM 0.5        0.7751         0.7675    1754

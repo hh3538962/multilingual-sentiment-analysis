@@ -1,0 +1,13 @@
+task,features,model,C,val_macro_f1,test_macro_f1,n_test
+3-class (neg/neu/pos),word,Logistic Regression,0.5,0.5253,0.532,2210
+3-class (neg/neu/pos),word,Linear SVM,0.5,0.5265,0.5221,2210
+3-class (neg/neu/pos),char,Logistic Regression,0.5,0.5444,0.5298,2210
+3-class (neg/neu/pos),char,Linear SVM,0.5,0.5342,0.5337,2210
+3-class (neg/neu/pos),word+char,Logistic Regression,1.0,0.5398,0.535,2210
+3-class (neg/neu/pos),word+char,Linear SVM,0.1,0.5373,0.5308,2210
+"binary (neg/pos, neutral removed)",word,Logistic Regression,5.0,0.7664,0.7625,1754
+"binary (neg/pos, neutral removed)",word,Linear SVM,0.5,0.7652,0.7604,1754
+"binary (neg/pos, neutral removed)",char,Logistic Regression,5.0,0.7667,0.7676,1754
+"binary (neg/pos, neutral removed)",char,Linear SVM,0.1,0.767,0.7696,1754
+"binary (neg/pos, neutral removed)",word+char,Logistic Regression,5.0,0.7748,0.7663,1754
+"binary (neg/pos, neutral removed)",word+char,Linear SVM,0.5,0.7751,0.7675,1754

@@ -1,0 +1,8 @@
+# Reviews excluded from the error examples because they contain personal data.
+# One SHA-256 prefix (16 hex chars) of the raw review text per line; the text itself is never stored here.
+# Added 2026-11-21 after reading the candidates by hand.
+dbbfefa577e8b8ad  # en: person's name
+14d4f478c1c7ebe1  # en: name / username
+88da8e3c271263aa  # en: full name
+6355128cf7980709  # en: full name
+2f7c62c53fe4a0cf  # fr: username

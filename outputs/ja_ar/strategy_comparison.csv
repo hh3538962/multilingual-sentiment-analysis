@@ -1,0 +1,9 @@
+model,evaluated_on,joint_macro_f1,separate_macro_f1,cross_lingual_direction,cross_lingual_macro_f1,vocab_overlap_with_other_language
+Multinomial Naive Bayes,Japanese,0.5012,0.5104,trained on Japanese -> tested on Arabic,0.2162,0.0023
+Multinomial Naive Bayes,Arabic,0.458,0.4615,trained on Arabic -> tested on Japanese,0.2151,0.0012
+Logistic Regression,Japanese,0.542,0.5312,trained on Japanese -> tested on Arabic,0.1589,0.0023
+Logistic Regression,Arabic,0.4868,0.4954,trained on Arabic -> tested on Japanese,0.202,0.0012
+Linear SVM,Japanese,0.5357,0.5353,trained on Japanese -> tested on Arabic,0.1631,0.0023
+Linear SVM,Arabic,0.4886,0.4924,trained on Arabic -> tested on Japanese,0.2045,0.0012
+Random Forest,Japanese,0.5205,0.5231,trained on Japanese -> tested on Arabic,0.1569,0.0023
+Random Forest,Arabic,0.4727,0.4838,trained on Arabic -> tested on Japanese,0.1811,0.0012

@@ -1,0 +1,9 @@
+model,language,n_test,accuracy,macro_precision,macro_recall,macro_f1
+Multinomial Naive Bayes,Japanese,1180,0.6127,0.5248,0.521,0.5012
+Multinomial Naive Bayes,Arabic,968,0.5568,0.4801,0.467,0.458
+Logistic Regression,Japanese,1180,0.5873,0.5443,0.5409,0.542
+Logistic Regression,Arabic,968,0.5227,0.4879,0.4885,0.4868
+Linear SVM,Japanese,1180,0.622,0.5452,0.5432,0.5357
+Linear SVM,Arabic,968,0.5537,0.493,0.4922,0.4886
+Random Forest,Japanese,1180,0.5831,0.5203,0.5223,0.5205
+Random Forest,Arabic,968,0.5041,0.4734,0.4755,0.4727

@@ -1,0 +1,8 @@
+﻿name,value,how_computed
+ja_duplicate_groups,123,Japanese: groups of identical cleaned texts (before duplicate removal) whose kept copy is in reviews_clean.csv
+ja_duplicate_groups_kept_nonmajority_label,13,"Japanese: of those groups, how many kept a label with fewer copies than the group's most common label (ties not counted); these groups cover 117 raw reviews"
+ar_duplicate_groups,196,Arabic: groups of identical cleaned texts (before duplicate removal) whose kept copy is in reviews_clean.csv
+ar_duplicate_groups_kept_nonmajority_label,35,"Arabic: of those groups, how many kept a label with fewer copies than the group's most common label (ties not counted); these groups cover 1301 raw reviews"
+test_reviews_matching_a_training_review,36,"reviews_split.csv: test reviews whose token text (text_tok) also occurs in the training split, out of 2148 test reviews"
+ja_test_reviews_matching_a_training_review,29,"same, Japanese test reviews only"
+ar_test_reviews_matching_a_training_review,7,"same, Arabic test reviews only"

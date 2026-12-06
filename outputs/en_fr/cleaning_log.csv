@@ -1,0 +1,19 @@
+﻿language,step,rows_removed,rows_after
+English,raw rows,10000,10000
+English,missing/empty text,0,10000
+English,invalid rating,0,10000
+English,mostly non-Latin script,239,9761
+English,6+ words and detected language != en,386,9375
+English,too short (<3 chars) after cleaning,264,9111
+English,no tokens left,37,9074
+English,duplicate token strings with tied labels (all copies dropped),111,8963
+English,"duplicate token strings, whole pair (one copy kept, majority label)",1722,7241
+French,raw rows,10000,10000
+French,missing/empty text,0,10000
+French,invalid rating,0,10000
+French,mostly non-Latin script,388,9612
+French,6+ words and detected language != fr,361,9251
+French,too short (<3 chars) after cleaning,246,9005
+French,no tokens left,32,8973
+French,duplicate token strings with tied labels (all copies dropped),120,8853
+French,"duplicate token strings, whole pair (one copy kept, majority label)",1366,7487

@@ -1,0 +1,15 @@
+﻿language,step,rows_removed,rows_after
+Japanese,raw rows,9190,9190
+Japanese,missing/empty text,3,9187
+Japanese,invalid rating,0,9187
+Japanese,detected language != ja,808,8379
+Japanese,too short (<3 chars) after cleaning,106,8273
+Japanese,duplicate texts,399,7874
+Japanese,no tokens left,9,7865
+Arabic,raw rows,10000,10000
+Arabic,missing/empty text,0,10000
+Arabic,invalid rating,0,10000
+Arabic,detected language != ar,1855,8145
+Arabic,too short (<3 chars) after cleaning,56,8089
+Arabic,duplicate texts,1629,6460
+Arabic,no tokens left,7,6453
